@@ -47,4 +47,4 @@ uv run arq agent.runtime.WorkerSettings
 ```
 
 ---
-*This wiki is synchronized from the docs/ directory of the main repository.*
+*This page is synchronized from the [`wiki/`](https://github.com/glaborie/Bastion-Agent/tree/master/wiki) directory of the main repository.*

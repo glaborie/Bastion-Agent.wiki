@@ -52,9 +52,8 @@ Tools are decorated with required roles:
 
 ```python
 @tool(name="read_file", required_role="operator")
-def read_file(path: str) -> str:
-    ...
+def read_file(path: str) -> str: ...
 ```
 
 ---
-*This wiki is synchronized from the docs/ directory of the main repository.*
+*This page is synchronized from the [`wiki/`](https://github.com/glaborie/Bastion-Agent/tree/master/wiki) directory of the main repository.*
